@@ -13,19 +13,19 @@ public class ScreenManager {
     private static ScreenManager instance;
     private Stage primaryStage;
     private Scene mainScene;
-    private MainScreenController mainScreenController;
+    private MenuController mainScreenController;
     
     private Scene addVooScene;
-    private AddVooScreenController addVooScreenController;
+    private TelaCadastroVooController addVooScreenController;
     
-    private Scene listaPassageirosScene;
-    private ListaPassageirosPorVooScreenController listaPassageirosPorVooScreenController;
+    private Scene listaReservasScene;
+    private TelaReservasController listaReservascreenController;
     
     private Scene addPassageirosScene;
-    private AddPassageiroScreenController addPassageiroScreenController;
+    private TelaCadastroPassageiroController addPassageiroScreenController;
     
-    private Scene emitirBilheteScene;
-    private EmitirBilheteScreenController emitirBilheteScreenController;
+    private Scene comprarPassagemScene;
+    private TelaComprarPassagemController comprarPassagemSceneController;
     
     private ScreenManager() { 
         this.initialize(); 
@@ -42,25 +42,25 @@ public class ScreenManager {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader();
             TabPane mainPane = fxmlLoader.load(getClass()
-                    .getResource("/br/ufrpe/flight_system/gui/MainScreen.fxml").openStream());            
+                    .getResource("com/example/sistemaaereo3va/Menu.fxml").openStream());
             this.mainScene = new Scene(mainPane); 
-            this.mainScreenController = (MainScreenController) fxmlLoader.getController();
+            this.mainScreenController = (MenuController) fxmlLoader.getController();
             
             fxmlLoader = new FXMLLoader();
             GridPane addVooPane = fxmlLoader.load(getClass()
-                    .getResource("/br/ufrpe/flight_system/gui/AddVoo.fxml").openStream());            
+                    .getResource("com/example/sistemaaereo3va/TelaCadastroVoo.fxml").openStream());
             this.addVooScene = new Scene(addVooPane); 
-            this.addVooScreenController = (AddVooScreenController) fxmlLoader.getController();
+            this.addVooScreenController = (TelaCadastroVooController) fxmlLoader.getController();
             
             fxmlLoader = new FXMLLoader();
             BorderPane listaPassageirosPane = fxmlLoader.load(getClass()
                     .getResource("/br/ufrpe/flight_system/gui/ListaPassageiros.fxml").openStream());            
-            this.listaPassageirosScene = new Scene(listaPassageirosPane); 
+            this.listaReservasScene = new Scene(listaPassageirosPane);
             this.listaPassageirosPorVooScreenController = (ListaPassageirosPorVooScreenController) fxmlLoader.getController();
             
             fxmlLoader = new FXMLLoader();
             GridPane addPassageirosPane = fxmlLoader.load(getClass()
-                    .getResource("/br/ufrpe/flight_system/gui/AddPassageiro.fxml").openStream());            
+                    .getResource("com/example/sistemaaereo3va/TelaCadastroPassageiro.fxml").openStream());
             this.addPassageirosScene = new Scene(addPassageirosPane); 
             this.addPassageiroScreenController = (AddPassageiroScreenController) fxmlLoader.getController();
             
@@ -68,7 +68,7 @@ public class ScreenManager {
             BorderPane emitirBilhetePane = fxmlLoader.load(getClass()
                     .getResource("/br/ufrpe/flight_system/gui/EmitirBilhete.fxml").openStream());            
             this.emitirBilheteScene = new Scene(emitirBilhetePane); 
-            this.emitirBilheteScreenController = (EmitirBilheteScreenController) fxmlLoader.getController();
+            this.comprarPassagemSceneController = (EmitirBilheteScreenController) fxmlLoader.getController();
         } catch (IOException e) {
             e.printStackTrace();
         }
@@ -90,8 +90,8 @@ public class ScreenManager {
         return addVooScreenController;
     }
     
-    public Scene getListaPassageirosScene() {
-        return listaPassageirosScene;
+    public Scene getListaReservasScene() {
+        return listaReservasScene;
     }
 
     public ListaPassageirosPorVooScreenController getListaPassageirosPorVooScreenController() {
@@ -110,8 +110,8 @@ public class ScreenManager {
         return emitirBilheteScene;
     }
 
-    public EmitirBilheteScreenController getEmitirBilheteScreenController() {
-        return emitirBilheteScreenController;
+    public EmitirBilheteScreenController getComprarPassagemSceneController() {
+        return comprarPassagemSceneController;
     }
 
     public Stage getPrimaryStage() {

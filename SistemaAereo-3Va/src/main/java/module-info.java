@@ -5,9 +5,9 @@ module com.example.sistemaaereo3va {
     requires org.controlsfx.controls;
     requires com.dlsc.formsfx;
     requires com.almasb.fxgl.all;
+ 
 
     opens com.example.sistemaaereo3va to javafx.fxml;
-    exports com.example.sistemaaereo3va;
     exports com.example.sistemaaereo3va.Exceptions;
     opens com.example.sistemaaereo3va.Exceptions to javafx.fxml;
     exports com.example.sistemaaereo3va.Interface;
