@@ -10,7 +10,7 @@ import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Voo;
 
 import java.util.List;
 
-public interface SIstemaAereoInterface {
+public interface SistemaAereoInterface {
 
 
     public void cadastrarVoo(Voo voo) throws VooJaExisteException;

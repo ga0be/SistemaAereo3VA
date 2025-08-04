@@ -46,4 +46,9 @@ public class Passageiro {
         return Objects.equals(that.getNome(), that.getNome()) && Objects.equals(getPassaporte(), that.getPassaporte()) && Objects.equals(getCpf(), that.getCpf());
     }
 
+    @Override
+    public String toString() {
+        return String.format("Nome: %s %s\n CPF: %s\n Passaporte: %s", this.nome, this.cpf, this.passaporte);
+    }
+
 }

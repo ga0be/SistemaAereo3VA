@@ -4,7 +4,7 @@ import com.example.sistemaaereo3va.Exceptions.PassageiroJaExisteException;
 import com.example.sistemaaereo3va.Exceptions.PassageiroNaoExisteException;
 import com.example.sistemaaereo3va.Exceptions.VooJaExisteException;
 import com.example.sistemaaereo3va.Exceptions.VooNaoExisteException;
-import com.example.sistemaaereo3va.Interface.SIstemaAereoInterface;
+import com.example.sistemaaereo3va.Interface.SistemaAereoInterface;
 import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Passageiro;
 import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Passagem;
 import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Voo;
@@ -14,7 +14,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-public class SistemaAereoGerenciamento implements SIstemaAereoInterface {
+public class SistemaAereoGerenciamento implements SistemaAereoInterface {
 
     private List<Voo> voos = new ArrayList<>();
     private Map<String, Passageiro> passageiros = new HashMap<>();

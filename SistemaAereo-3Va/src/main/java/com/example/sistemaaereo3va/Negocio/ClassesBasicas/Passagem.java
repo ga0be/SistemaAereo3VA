@@ -39,4 +39,9 @@ public class Passagem  {
         if (!(o instanceof Passagem that)) return false;
         return Objects.equals(that.getPassageiro(), that.getPassageiro()) && Objects.equals(getVoo(), that.getVoo());
     }
+
+    @Override
+    public String toString() {
+        return String.format("Passageiro: %s\nVoo: %s", this.passageiro, this.voo);
+    }
 }

@@ -1,26 +1,39 @@
 package com.example.sistemaaereo3va.Controllers;
 
+import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Voo;
 import com.example.sistemaaereo3va.Negocio.Fachada;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Button;
+import javafx.scene.control.DatePicker;
+import javafx.scene.control.TextField;
+
+import java.time.ZonedDateTime;
 
 public class TelaCadastroVooController {
 
-    @FXML ChoiceBox<Cidade> chBoxOrigem;
+    @FXML
+    ChoiceBox<Cidade> chBoxOrigem;
     @FXML ChoiceBox<Cidade> chBoxDestino;
 
-    @FXML DatePicker dtPickerOrigem;
+    @FXML
+    DatePicker dtPickerOrigem;
     @FXML DatePicker dtPickerDestino;
 
     @FXML TextField txtHoraOrigem;
     @FXML TextField txtHoraDestino;
     @FXML TextField txtNumAssentos;
 
-    @FXML TextField txtMinutoOrigem;
+    @FXML
+    TextField txtMinutoOrigem;
     @FXML TextField txtMinutoDestino;
 
     @FXML ChoiceBox<GmtZoneId> chBoxGmtOrigem;
     @FXML ChoiceBox<GmtZoneId> chBoxGmtDestino;
 
-    @FXML Button btnCancelarSalvarVoo;
+    @FXML
+    Button btnCancelarSalvarVoo;
     @FXML Button btnSalvarVoo;
 
     @FXML
@@ -41,7 +54,7 @@ public class TelaCadastroVooController {
     @FXML
     public void btnSalvarClicked(ActionEvent event) throws ElementoJaExisteException {
         if (!this.validarCampos()) {
-            Alert a = new Alert(AlertType.ERROR);
+            Alert a = new Alert(Alert.AlertType.ERROR);
             a.setHeaderText("");
             a.setTitle("Erro");
             a.setContentText("Formul�rio apresenta campos inv�lidos");
@@ -64,18 +77,9 @@ public class TelaCadastroVooController {
         ((Stage) this.btnCancelarSalvarVoo.getScene().getWindow()).close();
         this.limparCampos();
 
-        ScreenManager.getInstance().getMainScreenController().updateListaVoos();
+        SceneManager.getInstance().getMainScreenController().updateListaVoos();
     }
 
-    private boolean validarCampos() {
-        // TODO Escrever c�digo de valida��o para inser��o de novos voos verificando se todos os campos do formul�rio s�o v�lidos
-        // 1 - nenhum campo pode estar em branco
-        // 2 - valores n�mericos n�o podem conter texto
-        // 3 - os campos de hora n�o podem conter valores diferentes de 0 - 23 para hora e 0 - 59 para minutos
-        // 4 - a data e hora de chegada n�o pode ser anterior � data/hora de sa�da
-        // 5 - o m�todo deve retornar true se o formul�rio estiver v�lido
-        return false;
-    }
 
     public void limparCampos() {
         this.chBoxOrigem.getSelectionModel().clearSelection();

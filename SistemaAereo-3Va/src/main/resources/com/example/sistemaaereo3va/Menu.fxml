@@ -16,22 +16,22 @@
                         <Font name="System Bold" size="20.0" />
                     </font>
                 </Label>
-                <Button fx:id="BtnVoo" mnemonicParsing="false" onAction="#abrirCadastroLivro" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Cadastrar Voo" textFill="WHITE">
+                <Button fx:id="BtnVoo" mnemonicParsing="false" onAction="#vooClicked" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Cadastrar Voo" textFill="WHITE">
                     <font>
                         <Font size="14.0" />
                     </font>
                 </Button>
-                <Button fx:id="BtnPassageiro" mnemonicParsing="false" onAction="#abrirCadastroCliente" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Cadastrar Passageiro" textFill="WHITE">
+                <Button fx:id="BtnPassageiro" mnemonicParsing="false" onAction="#passageiroClicked" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Cadastrar Passageiro" textFill="WHITE">
                     <font>
                         <Font size="14.0" />
                     </font>
                 </Button>
-                <Button fx:id="BtnPasssagem" mnemonicParsing="false" onAction="#abrirCadastroEmprestimo" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Comprar Passagem" textFill="WHITE">
+                <Button fx:id="BtnPasssagem" mnemonicParsing="false" onAction="#passagemClicked" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Comprar Passagem" textFill="WHITE">
                     <font>
                         <Font size="14.0" />
                     </font>
                 </Button>
-                <Button fx:id="btnLista" mnemonicParsing="false" onAction="#abrirRelatorios" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Lista de reservas" textFill="WHITE">
+                <Button fx:id="btnLista" mnemonicParsing="false" onAction="#listClicked" prefHeight="40.0" prefWidth="220.0" style="-fx-background-color: #3F51B5; -fx-background-radius: 6; -fx-text-fill: #ffffff;" text="Lista de reservas" textFill="WHITE">
                     <font>
                         <Font size="14.0" />
                     </font>

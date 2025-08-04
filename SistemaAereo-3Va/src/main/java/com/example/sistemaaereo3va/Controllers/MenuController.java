@@ -1,66 +1,58 @@
 package com.example.sistemaaereo3va.Controllers;
 
-import com.example.biblioteca3.Negocio.ClassesBasicas.Funcionario;
+import com.example.sistemaaereo3va.Negocio.ClassesBasicas.Passageiro;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 
 public class MenuController {
-    @FXML
-    private Button btnFuncionarios;
-    @FXML private Button btnCadastroLivro;
-    @FXML private Button btnCadastroCliente;
-    @FXML private Button btnCadastroEmprestimo;
-    @FXML private Button btnRelatorios;
-
-    private Funcionario cadastro;
 
 
-    public Funcionario getCadastro(){
+    private Passageiro cadastro;
+
+
+    public Passageiro getCadastro(){
         return cadastro;
     }
 
-    public void setCadastro(Funcionario cadastro){
+    public void setCadastro(Passageiro cadastro){
         this.cadastro = cadastro;
     }
 
 
 
     @FXML
-    public void abrirCadastroLivro() {
+    public void vooClicked() {
         SceneManager sceneManager = SceneManager.getInstance();
-        sceneManager.changeScreen("cadastroLivro.fxml",
-                "Pesquisa de livrosr");
+        sceneManager.changeScreen("TelaCadastroVoo.fxml",
+                "Cadsastrar voo");
     }
 
     @FXML
-    public void abrirCadastroCliente() {
+    public void passageiroClicked() {
         SceneManager sceneManager = SceneManager.getInstance();
-        sceneManager.changeScreen("cadastroCliente.fxml",
-                "Cadastro de clientes");
+        sceneManager.changeScreen("TelaCadastroPassageiro.fml",
+                "Cadastro de passageiros");
     }
 
     @FXML
-    public void abrirCadastroEmprestimo() {
+    public void passagemClicked() {
         SceneManager sceneManager = SceneManager.getInstance();
-        sceneManager.changeScreen("cadastroEmprestimo.fxml",
-                "Painel de Emprestimos");
+        sceneManager.changeScreen("TelaComprarPassagem.fxml",
+                "Comprar passagem");
     }
 
     @FXML
-    public void abrirRelatorios() {
+    public void listClicked() {
         SceneManager sceneManager = SceneManager.getInstance();
-        sceneManager.changeScreen("relatorios.fxml",
-                "Visualização de relatorios");
+        sceneManager.changeScreen("TelaReservas.fxml",
+                "Visualização de reservas");
     }
 
 
     @FXML
     public void sair() {
         this.setCadastro(null);
-        SceneManager sceneManager = SceneManager.getInstance();
-        sceneManager.getLoginController().setFieldsNull();
-
-        sceneManager.changeScreen("login.fxml", "Sistema de Biblioteca");
+      System.exit(0);
     }
 
 

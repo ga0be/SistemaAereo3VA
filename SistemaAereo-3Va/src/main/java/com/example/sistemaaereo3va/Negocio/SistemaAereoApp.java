@@ -1,7 +1,7 @@
 package com.example.sistemaaereo3va.Negocio;
 
 
-import com.example.sistemaaereo3va.Controllers.ScreenManager;
+import com.example.sistemaaereo3va.Controllers.SceneManager;
 import javafx.application.Application;
 import javafx.scene.image.Image;
 import javafx.stage.Stage;
@@ -10,7 +10,7 @@ public class SistemaAereoApp extends Application {
 
     @Override
     public void start(Stage primaryStage) throws Exception {
-        primaryStage.setScene(ScreenManager.getInstance().getMainScene());
+        primaryStage.setScene(SceneManager.getInstance().getMainScene());
         primaryStage.setTitle("Flight and ticket management system");
         
         primaryStage.setWidth(800);
@@ -18,7 +18,7 @@ public class SistemaAereoApp extends Application {
         primaryStage.setResizable(false);
         primaryStage.getIcons().add(new Image("airplane-57-16.png"));
         
-        ScreenManager.getInstance().setPrimaryStage(primaryStage);
+        SceneManager.getInstance().setPrimaryStage(primaryStage);
         
         primaryStage.show();
     }
